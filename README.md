@@ -1,5 +1,10 @@
 # Quantitative bounds for the primitive-set game of Erdős Problem 872
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-19-000072.svg)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000072&version=1)
+
+[PALOMAR-2026-12-19-000072 v1](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000072&version=1)
+pins commit [`81a7c747c77d23c5fe6444d221736664a7d66bc7`](https://github.com/xa8zz/erdos-872-order-lean/tree/81a7c747c77d23c5fe6444d221736664a7d66bc7).
+
 **Om Buddhdev** ([@xa8zz](https://github.com/xa8zz))
 
 Two players alternately choose distinct integers from $\{2,\ldots,n\}$.
